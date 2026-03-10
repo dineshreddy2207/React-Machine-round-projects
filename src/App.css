@@ -1,0 +1,12 @@
+.outer{
+  border: 1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px;
+}
+
+.inner{
+  background-color: green;
+  color: white;
+  padding: 1px;
+}
